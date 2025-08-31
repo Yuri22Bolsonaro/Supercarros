@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Supercarros - Lendas da Velocidade</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/24h.png" alt="Logotipo Supercarros" class="nav-img" loading="lazy" width="auto" height="160" style="object-fit:contain;">
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao">
+                  Acessibilidade
+                </button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista ">
+                  <button id="aumentar-fonte" class="btn btn-primary fw-bold">+</button>       
+                  <button id="diminuir-fonte" class="btn btn-primary fw-bold">-</button>
+                  <button id="alterna-contraste" class="btn btn-primary fw-bold">
+                     <i class="bi bi-shadows"></i>
+                  </button>
+                </div>
+              </div>                         
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-white fst-italic fw-bold">Supercarros: As Lendas da Velocidade</h1>
+                    <img src="img/nfs.png" alt="Supercarro de luxo em destaque, com design aerodinâmico e moderno" class="mb-3" width="auto"
+                        height="300" loading="lazy">
+                    <a href="#supercarros"
+                        class="btn btn-primary btn-lg botao-inicio fw-semibold">Descubra!</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="supercarros" class="my-5 pt-6 secao-Racionais">
+            <div class="container d-flex align-items-center flex-row-reverse">
+                <div class="col-5 text-center">
+                    <img src="img/6.jpg" 
+                        class="rounded-pill img-fluid shadow" 
+                        width="546" height="662" loading="lazy"
+                        alt="Supercarro em alta velocidade em pista de corrida">
+                </div>
+                <div class="col-7">
+                    <h2>Supercarros</h2>
+                    <p class="p-2">
+                        Os supercarros representam o ápice da engenharia automotiva, combinando design inovador, tecnologia de ponta e desempenho extremo. 
+                        Ícones como Ferrari, Lamborghini, McLaren e Bugatti desafiam limites de velocidade e redefinem o conceito de luxo sobre rodas. 
+                        Cada modelo é uma obra-prima, projetada para proporcionar experiências únicas, seja nas pistas ou nas ruas. 
+                        Mais do que veículos, os supercarros são símbolos de paixão, exclusividade e inovação para entusiastas do mundo todo.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-1 mt-3 fundo-galeria ">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-6">
+                        <img src="img/1.jpg"
+                            class="img-fluid rounded-5" loading="lazy"
+                            alt="Supercarro alinhado no grid de largada, pronto para acelerar">
+                    </div>
+                    <div class="col-md-5">
+                        <img src="img/2.jpg" class="img-fluid rounded-5"
+                            loading="lazy"
+                            alt="Supercarro fazendo curva em alta velocidade durante corrida">
+                    </div>
+                    <div class="row justify-content-md-center">
+                        <div class="col-md-5">
+                            <img src="img/3.jpg"
+                                class="img-fluid rounded-5" loading="lazy"
+                                alt="Equipe celebrando vitória de supercarro nos boxes">
+                        </div>
+                        <div class="col-md-6">
+                            <img src="img/5.jpg" class="img-fluid rounded-5"
+                                loading="lazy"
+                                alt="Piloto de supercarro levantando troféu de campeão">
+                        </div>
+                        <div class="row justify-content-md-center">
+                            <div class="col-md-6">
+                                <img src="img/8.png"
+                                    class="img-fluid rounded-5" loading="lazy"
+                                    alt="Capacete estilizado de piloto de supercarros com detalhes modernos">
+                            </div>
+                            <div class="col-md-5">
+                                <img src="img/9.png" class="img-fluid rounded-5"
+                                    loading="lazy"
+                                    alt="Pit stop rápido de equipe de supercarros durante corrida">
+                            </div>
+                            <div class="row justify-content-md-center">
+                                <div class="col-md-5">
+                                    <img src="img/11.jpg"
+                                        class="img-fluid rounded-5" loading="lazy"
+                                        alt="Piloto sorrindo ao lado de seu supercarro">
+                                </div>
+                                <div class="col-md-6">
+                                    <img src="img/10.jpg" class="img-fluid rounded-5"
+                                        loading="lazy"
+                                        alt="Piloto recebendo medalha no pódio de corrida de supercarros">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3">Entre em contato</h2>
+                    <form id="contato-form" action="mailto:00001088564045sp@al.educacao.sp.gov.br" method="POST" enctype="text/plain">
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="Nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo" required>
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="Email" class="form-control rounded-3 mt-1" placeholder="Digite seu email" required>
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="Mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill tamanho-botao">Enviar mensagem</button>
+                        </div>
+                    </form>
+                    <p class="mt-3 text-muted small">O envio será feito pelo seu programa de email padrão.</p>
+                </div>
+            </div>
+        </section>
+        <script>
+        document.getElementById('contato-form').addEventListener('submit', function(e) {
+            var nome = document.getElementById('nome').value;
+            var email = document.getElementById('email').value;
+            var mensagem = document.getElementById('mensagem').value;
+            var mailto = 'mailto:00001088564045sp@al.educacao.sp.gov.br'
+                + '?subject=' + encodeURIComponent(nome)
+                + '&body=' + encodeURIComponent(
+                    'Nome: ' + nome + '\n'
+                    + 'Email: ' + email + '\n'
+                    + 'Mensagem: ' + mensagem
+                );
+            window.location.href = mailto;
+            e.preventDefault();
+        });
+        </script>
+    </main>
+    <footer class="text-center p-3 fst-italic">
+        <p>Siga nossas redes para mais sobre Supercarros:</p>
+        <i class="bi bi-instagram" style="color: #E1306C;"></i>
+        <i class="bi bi-facebook" style="color: #1877F3;"></i>
+        <i class="bi bi-twitter-x" style="color: #8d8d8d;"></i>
+        <i class="bi bi-youtube" style="color: #FF0000;"></i>
+        <i class="bi bi-tiktok" style="color: #ffffff;"></i>
+        <i class="bi bi-whatsapp" style="color: #25D366;"></i>
+        <i class="bi bi-linkedin" style="color: #0077B5;"></i>
+        <i class="bi bi-xbox" style="color: #107C10;"></i>
+        <i class="bi bi-nintendo-switch" style="color: #E60012;"></i>
+        <i class="bi bi-playstation" style="color: #003087;"></i>
+        <i class="bi bi-discord" style="color: #5865F2;"></i>
+        <i class="bi bi-twitch" style="color: #9147FF;"></i>
+        <p class="mt-3">Made by YuriBR404. Discover the world of supercars and speed legends!</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
